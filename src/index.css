@@ -1,0 +1,50 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+/* ... kode tailwind Anda yang sudah ada ... */
+
+@media print {
+  /* Sembunyikan elemen navigasi dan tombol */
+  nav, aside, button, .no-print, [role="navigation"] {
+    display: none !important;
+  }
+
+  /* Buat konten utama melebar penuh */
+  main, .main-content {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  /* Atur tabel agar terlihat profesional di kertas */
+  table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+  }
+  
+  th, td {
+    border: 1px solid #000 !important; /* Garis hitam tegas */
+    padding: 8px !important;
+    color: #000 !important;
+  }
+
+  /* Munculkan elemen yang tadinya tersembunyi (khusus cetak) */
+  .print-only {
+    display: block !important;
+  }
+}
+
+/* Sembunyikan elemen laporan di layar browser biasa */
+.print-only {
+  display: none;
+}
